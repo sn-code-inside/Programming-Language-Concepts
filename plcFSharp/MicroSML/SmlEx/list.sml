@@ -68,13 +68,13 @@ val l03 =
 val l04 =
   let
     fun pair x = fn y -> x :: y :: nil  (* Represent a coordinate as a list with two elements *)
-    fun fst p = hd p
-    fun snd p = hd (tl p)
+    fun fst' p = hd p
+    fun snd' p = hd (tl p)
     val p = pair 3 4
     val xs = 3 :: 4 :: nil
   in
-    test (fst p) 3;
-    test (snd p) 4;
+    test (fst' p) 3;
+    test (snd' p) 4;
     test (cmp (fn x -> fn y -> x = y) p xs) true
   end
       

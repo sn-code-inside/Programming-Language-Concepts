@@ -107,14 +107,16 @@ let rec isSubType ch t1 t2 =
       None -> fatal ("Type.isSubType: can't find class type " + cn1 + " in class hierarchy " +
                      (ppClassHierarchy ch) + ".")
     | Some (Classdec(_,super,_,_)) -> isSubType ch (TypO super) t2
-  | (TypV,_) -> fatal ("Type.isSubType: void type should never be used in context of a declared type.")
-  | (_,TypV) -> fatal ("Type.isSubType: void type should never be used in context of a declared type.")
+  | (TypV,_) -> fatal ("Type.isSubType1: void type should never be used in context of a declared type.")
+  | (_,TypV) -> fatal ("Type.isSubType2: void type should never be used in context of a declared type.")
   | _ -> false
 
 // Subtyping including void methods, <:_lambda
 let isResSubType ch t1 t2 =
   match (t1,t2) with
     (TypV,TypV) -> true  // Return types of two void methods also fulfil subtype relation.
+  | (TypV,_) -> false // exF65.java
+  | (_,TypV) -> false // exF64.java
   | _ -> isSubType ch t1 t2
 
 // More specific method signature

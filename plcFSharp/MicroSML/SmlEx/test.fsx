@@ -168,7 +168,8 @@ let tests =
    ("ex14.sml","4 9 5 4 4 4",allTT);
    ("ex17.sml","43",allTT);         
    ("ex18.sml","42",allTT);      
-   ("ex19.sml","85 -1",allTT);   
+   ("ex19.sml","85 -1",allTT);
+   ("ex20.sml","",allTT);      
    ("exn01.sml","true true true true true 1 3 4 true 42 42 true " + nl + "Result value: 1",allNonSilentTT);
    ("exn02.sml","42 4242 " + nl + "Result value: Uncaught exception 2",allNonSilentTT);
    ("exn03.sml","42 4242 " + nl + "Result value: Uncaught exception 2",allNonSilentTT);

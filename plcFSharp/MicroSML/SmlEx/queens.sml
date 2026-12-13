@@ -7,18 +7,18 @@
 fun abs x = if x < 0 then -x else x
 
 fun pair x = fn y -> x :: y :: nil  (* Represent a coordinate as a list with two elements *)
-fun fst p = hd p
-fun snd p = hd (tl p)				   
+fun fst' p = hd p
+fun snd' p = hd (tl p)				   
 
 (* 
  * val threat : (int * int) -> (int * int) -> bool
  * Returns true iff the queens at the given positions threaten each other
  *)
 fun threat p1 = fn p2 ->
-  let val x1 = fst p1
-      val y1 = snd p1
-      val x2 = fst p2
-      val y2 = snd p2
+  let val x1 = fst' p1
+      val y1 = snd' p1
+      val x2 = fst' p2
+      val y2 = snd' p2
   in
     x1 = x2 || y1 = y2 || abs (x1-x2) = abs (y1-y2)
   end

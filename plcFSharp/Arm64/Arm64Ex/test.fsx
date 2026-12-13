@@ -1,6 +1,6 @@
 // Script to compile and run example programs with micro-C Arm64 compiler
 
-// Remember to build the compiler before running this test suite.
+// Remember to build the compiler and driver.c before running this test suite.
 
 // Script expects started from the Arm64/Arm64Ex directory, e.g.:
 //   dotnet fsi test.fsx
@@ -18,20 +18,6 @@ let println s = if verbose then printfn "%s" s else ()
 // Make sure current directory is ListC required to use dotnet run.
 let testdir = "Arm64Ex"
 
-// microVM executable depends on OS
-// DELETE
-let microvm =
-  if System.Runtime.InteropServices.RuntimeInformation.IsOSPlatform(System.Runtime.InteropServices.OSPlatform.Windows) then
-    "microvm.exe"
-  else
-    "microvm" 
-//DELETE
-let machine =
-  if System.Runtime.InteropServices.RuntimeInformation.IsOSPlatform(System.Runtime.InteropServices.OSPlatform.Windows) then
-    "machine.exe"
-  else
-    "machine" 
-
 // Assumes compiled
 let driverLib = "driver.o"
 
@@ -48,7 +34,7 @@ let delExe() = runCmd ("rm -f " + Path.Combine(testdir,"try"))
 delExe();
 
 // Compile with micro-C Arm64 compiler
-let compMicroC f = runCmd ("dotnet run " + Path.Combine (testdir,f))
+let compArm64 f = runCmd ("dotnet run " + Path.Combine (testdir,f))
 let compLinkRunExe (f:string) arg =
   let stem = if f.EndsWith(".c")
                then f.Substring(0,f.Length-2)
@@ -76,7 +62,7 @@ let runOne f arg (expected:string) =
 // Compile and run program f with given arguments cs.
 let test (f,arg,expected) =
   printfn "Compiling file %s" f;
-  let (out, err, code) = compMicroC f
+  let (out, err, code) = compArm64 f
   if err <> "" 
     then println ("with error " + err)
     else println "";
@@ -84,7 +70,7 @@ let test (f,arg,expected) =
 
 // Tests that succeed with micro-C
 let tests = [("ex01.c","10","10 9 8 7 6 5 4 3 2 1");
-             //("ex02.c","","0 0 3 0 3 227 12 12 14 114 4 1 1");
+             //("ex02.c","","0 0 3 0 3 227 12 12 14 114 4 1 1");   Prints actual addresses which differ over runs.
              ("ex03.c","10","0 1 2 3 4 5 6 7 8 9");
              ("ex04.c","10","1 1 2 6 24 120 720 5040 40320 362880");
              ("ex05.c","10","100 10");
@@ -110,7 +96,7 @@ let tests = [("ex01.c","10","10 9 8 7 6 5 4 3 2 1");
              ("ex20.c","0 10","2222 0");                          
              ("ex21.c","","117"); 
              ("ex22.c","10","");
-             // ("ex23.c","","2 3 8 6 7 11 22 8 2 3 22 11");
+             // ("ex23.c","","2 3 8 6 7 11 22 8 2 3 22 11");  // Prints actual addresses which differ over runs.
              ("ex24.c","","666");
              ("ex25.c","","5 10345");
              ("ex26.c","10","10 4");

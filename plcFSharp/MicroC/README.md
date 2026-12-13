@@ -9,7 +9,7 @@ machine.
 
 Chapter 12 shows that thinking in continuations is beneficial also
 when compiling micro-C to stack machine code. Generating stack machine
-code back-wards may seem silly, but it enables the compiler to inspect
+code backwards may seem silly, but it enables the compiler to inspect
 the code that will consume the result of the code being generated
 right now.  This permits the compiler to perform many optimizations
 (code improvement) easily.
@@ -268,6 +268,10 @@ CEx/test.fsx
 The test suite contains micro-C test programs. Program
 arguments and expected output are specified in the `test.fsx` file.
 
+Running the test suite expects both the C (`machine.c`) and Java (`Machine.java`) virtual stack machines to be available as explained above. The test suite also expects the [micro-VM](../MicroVM/README.md) machine to be available. You can run the test suite without all the stack machines are available but will see errors reported.
+
+The test suite works on both the forward and backward compiler depending on which one you build.
+
 Run the test suite from the `CEx` directory:
 
 ```bash
@@ -312,6 +316,5 @@ The test script:
 > **Note:** The test suite is relatively slow because it launches
     external system processes to compile and execute each program.
 
-The test suite works for both the forward and backwards compiler. You
-need to build the compiler before applying the test script.
+Remember to build the forward or backward micro-C compiler depending on which you want to test.
 

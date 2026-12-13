@@ -7,3 +7,12 @@ and g x = x
 
 printfn "%d" (f 2)
 
+(* Below shows that you can also leave out rec in Standard ML
+   and get same behaviour as in F#
+
+val f = fn x => x + 1;
+val f = fn x => f x;
+
+val result = f 41;   (* result = 42 *)
+
+*)   

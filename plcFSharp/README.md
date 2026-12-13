@@ -21,7 +21,7 @@ implement all exercises in the same set of files.
 
 ## Example Code
 
-The table below should what directories contain example code used in
+The table below show what directories contain example code used in
 each chapter.
 
 | Chapter | Title | Example Code |

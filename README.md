@@ -65,22 +65,24 @@ Some example lecture slides are included as supporting material, see
 [Lecture Slides](./plc3rd/slides/README.md)
 
 
-## Bibliographic data, third edition (2026)
-TODO
+## Bibliographic data, third edition (2027)
+
 [Peter Sestoft](https://raspi.itu.dk/~sestoft/), [Niels
       Hallenberg](https://www.linkedin.com/in/nielshallenberg/) :
       Programming Language Concepts, Third edition, [Springer
       Undergraduate Topics in Computer
       Science](http://www.springer.com/series/7592) </a>. The [book's
-      page](linklink) at
-      Springer.  Front matter and back matter are freely available.
+      page](https://link.springer.com/book/9783032385789) at
+      Springer.
 
 Order it from
-[Amazon.de](linklink)
+[Amazon.com](https://www.amazon.com/Programming-Language-Concepts-Undergraduate-Computer/dp/3032385784/ref=sr_1_11?crid=35842EQWPK0ZS&dib=eyJ2IjoiMSJ9.oFDbMo7hsUApkfu4AB4AwmgCZT-_z-SJ9dap81KpD8g8vRdUipp-up1Ui7VO2o2KVupFN0Cmj4dvh8OgbNPQ-HbaeZLaMy0qKzdd7HDqnTzW1oflZUfsg8bIpnBlCQVN1sSv1N0zN1OMFy3XJ2Gecl5PhWWvfKHANMChlBCad9KuQW7IrGCWPFGteW-fq8YxLArG-vPvW5aMtsooFDj3H6QyJD_3IyEyX2Cnhp-wcXY.TWEvPqfjBLYCpFXpBTWasusWTijWfuDafXcCVR-STGg&dib_tag=se&keywords=programming+language+concepts&qid=1797148134&sprefix=programming+language+concepts%2Caps%2C241&sr=8-11) 
 or
-[Amazon.co.uk](linklink)
+[Amazon.de](https://www.amazon.de/-/da/Programming-Language-Concepts-Undergraduate-Computer/dp/3032385784/ref=sr_1_6?crid=2V0JM20FS37XC&dib=eyJ2IjoiMSJ9.dm411zl839DjTGHMvca65N_eC5KfxcYxLdzoCRzTPERe-ldZ8iprhgISjOubo0A_xQTsUPklmsI9eVmcQw3MVnWDQG97B3OSUlcT49BtfOVvy8ywdu8wjFEN75mY5kS0FM806kHrOTe7yxV6xluwupX0FWcA0-vr5m_X2UMdqetgrSks2L3MqgavugoG3f3kZi84ZjS3hH7uYRFThnJXZKfx8FXWSkkhIG35-RLBbsc.QxPUCINtGx0qQCTrps9aZKOvMof6TfECGhR38UiB8ac&dib_tag=se&keywords=programming+language+concepts&qid=1797147718&sprefix=programming+language+concepts+%2Caps%2C169&sr=8-6)
+or
+[Amazon.co.uk](https://www.amazon.co.uk/Programming-Language-Concepts-Undergraduate-Computer/dp/3032385784/ref=sr_1_7?crid=208T06ZT5YBCG&dib=eyJ2IjoiMSJ9.gZANZRW3UPxEBcg1jMIbpwz_S6rdUvtO5Om4KrUbXAPh3-ykQI7cLXt-1QePyedaLnlHwUiI87DTPmjbMrhGsTosQp3WlJMav_ZB6qyxoG4CZ_mg5fYyenaHyqls3FLFr721PalShsO2NRPvYbNlCFNktwDM5OtCcgoFGK_iG7jsar-RqhuBdfJcaeETWaRKUOWwWx3PGpNOeNHwIFq3sFfVg-JllE1svEnSzjFVtHo.sAdilwLUfxuqyD_DsHOXnydczi5gxq2r_mTbDLZjIX0&dib_tag=se&keywords=programming+language+concepts&qid=1797148080&sprefix=programming+language+concept%2Caps%2C218&sr=8-7)
 or straight from
-[Springer](linklink).
+[Springer](https://link.springer.com/book/9783032385789#overview).
 
 [Errata for the third edition](plc3rd/errata3rd.md).
 
@@ -93,7 +95,7 @@ or straight from
       Science](http://www.springer.com/series/7592) </a> xv + 341
       pages.  ISBN 978-3-319-60788-7. September 2017. The [book's
       page]( http://www.springer.com/gp/book/9783319607887) at
-      Springer.  Front matter and back matter are freely available.
+      Springer.
 
 Order it from
 [Amazon.com](https://www.amazon.com/Programming-Language-Concepts-Undergraduate-Computer-ebook/dp/B075BGDD4P)
@@ -110,5 +112,5 @@ or straight from
     Computer Science](http://www.springer.com/series/7592). xiv + 278
     pages.  ISBN 978-1-4471-4155-6. July 2012. The [book's
     page](http://www.springer.com/computer/swe/book/978-1-4471-4155-6)
-    at Springer. Front matter and back matter is freely available.
+    at Springer.
 

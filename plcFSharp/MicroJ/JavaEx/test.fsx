@@ -182,7 +182,8 @@ let typErrTests = ["exF01.java"; "exF02.java"; "exF03.java"; "exF04.java"; "exF0
                    "exF26.java"; "exF27.java"; "exF28.java"; "exF29.java"; "exF30.java";
                    "exF31.java"; "exF32.java"; "exF33.java"; "exF34.java"; "exF35.java";
                    "exF36.java"; "exF37.java"; "exF38.java"; "exF39.java"; 
-                   "exF44.java"; "exF45.java"; "exF47.java"; "exF61.java"]
+                   "exF44.java"; "exF45.java"; "exF47.java"; "exF61.java";
+                   "exF64.java"; "exF65.java"]
 let testAllTypErrs = List.map testTypErrMicroJAndJavac typErrTests
 
 // Compile and expect type errors on micro-Java.

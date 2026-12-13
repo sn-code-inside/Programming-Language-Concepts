@@ -137,3 +137,9 @@ let ex8 = Write(Prim("<", CstI 4, FromTo(1, 10)));
 
 // every(write(4 < (1 to 10)))
 let ex9 = Every(Write(Prim("<", CstI 4, FromTo(1, 10))));
+
+// every (write (1 to 3);(4 to 5))
+let ex10 = Every(Write(Seq(FromTo(1,3),FromTo(4,5))))
+
+// every ((1 to 3) & (write (1 to 3);(4 to 5)))
+let ex11 = Every(And(FromTo(1,3),Write(Seq(FromTo(1,3),FromTo(4,5)))))
